@@ -1,0 +1,6 @@
+{
+  "name": "Mercato Atelier",
+  "description": "Multi-vendor design marketplace and real-time seller inventory and order management workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
